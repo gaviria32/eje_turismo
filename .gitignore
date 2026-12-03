@@ -1,0 +1,49 @@
+# --- Secretos y configuración local ---
+# Tokens de los bots, clave de Groq y credenciales de la base de datos.
+.env
+.env.*
+!.env.example
+
+# --- Entorno virtual y dependencias ---
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# --- Herramientas de calidad y pruebas ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# --- Logs de ejecución (iniciar.ps1: ngrok, cloudflared, config, webhooks) ---
+.logs/
+*.log
+
+# --- Datos locales de Docker / PostgreSQL ---
+pgdata/
+postgres-data/
+
+# --- Editores e IDE ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Configuración local de Claude Code ---
+.claude/settings.local.json
